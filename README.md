@@ -37,24 +37,22 @@ and the unglamorous infrastructure work that makes other engineers faster.
 \### A note for any readers
 
 
+### A note for any readers
 
-Almost everything I've built is proprietary — emissions compliance systems, financial
+Almost everything I've built professionally is proprietary — emissions compliance systems,
+financial transaction workflows, identity and access platforms, embedded firmware. What's
+public here is personal work.
 
-transaction workflows, identity and access platforms, embedded firmware. None of it is mine
+The one worth a look is **[Fellowship Curator](https://github.com/hendersonalexanders/FellowshipCurator)**:
+a desktop app whose agent reads event flyers with a local vision model, with human approval
+for every write, guardrails enforced in code rather than the prompt, per-run tracing, and an
+eval suite that measures what prompting alone misses.
 
-to publish. What's here is hobby code: parsing and charting data out of a game I play,
-
-because apparently I do this for fun too.
-
-
+The rest is me parsing and charting data from a game I play, because apparently I do this
+for fun too.
 
 If you're evaluating me and want to talk about real work, I'm happy to walk through
-
-architecture and tradeoffs in detail — \[LinkedIn](https://www.linkedin.com/in/alexander-henderson-82966972/)
-
+architecture and tradeoffs in detail — [LinkedIn](https://www.linkedin.com/in/alexander-henderson-82966972/)
 is the fastest way to reach me.
-
-
-
 📍 Chicago, IL
 
